@@ -1,5 +1,5 @@
 # CardParty
-CardParty is a typical game of Uno, but it's built up with a system like Kahoot.(the so called "displaymode")  
+CardParty is a typical game of Uno, but it's built up with a system like Kahoot(refered to in this wiki as "displaymode").  
 That means that there is one serverpage where the current card is shown.  
 The clients have their own pages where only their cards are shown.
 
